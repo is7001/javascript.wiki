@@ -14,7 +14,7 @@ const로 선언하는 상수는 다른 프로그래밍 언어에서와 마찬가
     const REPUBLIC_OF_KOREA = 1; // pass
 IE11도 const와 관련한 대부분의 기능들은 지원하지만 아래의 몇 가지는 지원하지 않는다.  
 
-**1.for in Loop내부에서 cursor를 const로 선언하는 방식**  
+**for in Loop내부에서 cursor를 const로 선언하는 방식**  
 
     let num = [10,20,30,40];
     for (const value in num) {
