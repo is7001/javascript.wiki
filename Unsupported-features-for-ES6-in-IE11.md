@@ -25,6 +25,26 @@ IE11도 const와 관련한 대부분의 기능들은 지원하지만 아래의 �
       console.log(value);
     }
 
+**for of Loop기능에 대한 일반적인 설명**
+
+for of 구문은 배열의 경우에는 값들을, ~~객체의 경우에는 key의 순서대로 각 key에 할당된 value들을~~ 하나씩 순회한다.
+객체의 경우 for of 구문으로 접근하려면 다음과 같은 방식을 이용해야 한다.
+
+    let obj = {
+      a : 3,
+      b : 9,
+      c : {
+        kk : 1,
+        mm : 'dafsdf'
+      }
+    }
+    for(const [key, value] of Object.entries(obj)) {
+      console.log(`${key} ${value}`);
+    }
+
+즉, [key, value]의 조합으로 접근해야 하며, Object객체가 제공하는 entries() method를 사용해야 한다.
+
+
 ### [const_for_in]()
 
 **for in Loop내부에서 cursor를 const로 선언하는 방식**  
