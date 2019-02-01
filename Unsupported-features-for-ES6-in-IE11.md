@@ -2,11 +2,12 @@
 
 ### ## 물론 위 링크에서 하나하나 확인이 가능하지만, sample code를 기반으로 정리하는 것이 필요해 보여서 시작함.
 
-- [const](#const)
-
+- [const와 관련한 IE의 미지원 기능들](#const)
+- [for in의 cursor를 const로 선언 불가능](#const_for_in)
+- [for of의 cursor를 const로 선언 불가능](#const_for_of)
 
 ***
-### [const]()
+## [const]()
 const는 let과 동일한 block scope를 가지며, 상수를 선언과 할당이 하나의 코드에서 함께 처리되어야 한다.
 const로 선언하는 상수는 다른 프로그래밍 언어에서와 마찬가지로 모두 대문자를 이용한다.
 
@@ -14,6 +15,17 @@ const로 선언하는 상수는 다른 프로그래밍 언어에서와 마찬가
     const REPUBLIC_OF_KOREA = 1; // pass
 IE11도 const와 관련한 대부분의 기능들은 지원하지만 아래의 몇 가지는 지원하지 않는다.  
 
+
+### [const_for_of]()
+
+**for of Loop내부에서 cursor를 const로 선언하는 방식**
+
+    let num = [10,20,30,40];
+    for(const value of num) {
+      console.log(value);
+    }
+
+### [const_for_in]()
 
 **for in Loop내부에서 cursor를 const로 선언하는 방식**  
 
